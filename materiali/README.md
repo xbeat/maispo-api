@@ -1,0 +1,28 @@
+# Materiali su MAISPO
+
+In italiano. Tutti i dati negli esempi e nelle schermate sono inventati.
+
+## Manuale
+- [Manuale del gestionale](manuale/Manuale-del-gestionale-MAISPO.pdf): come si usa, passo per passo
+
+## Per iniziare
+- [Manuale di partenza con Muse](onboarding/Manuale-di-partenza-con-Muse.pdf)
+- [Kit di avvio del distributore di carburanti](onboarding/Kit-di-avvio-distributore.pdf), con i [file di esempio](onboarding/esempi)
+- [Prompt pronti per Muse, Claude, ChatGPT e modelli aperti](prompt/README.md)
+
+## Presentazioni
+- [Imprese](pitch/MAISPO-Imprese.pdf)
+- [Studi professionali](pitch/MAISPO-Studi.pdf)
+- [Studi di fiscalità internazionale](pitch/MAISPO-Studi-fiscalita-internazionale.pdf)
+- [Albergo e ristorante](pitch/MAISPO-Albergo-e-ristorante.pdf)
+- [Azienda agricola](pitch/MAISPO-Agricola.pdf)
+- [Energia: venditore e rete di agenzie](pitch/MAISPO-Energia-rete-agenzie.pdf)
+- [Il sistema produttivo autonomo](pitch/Il-sistema-produttivo-autonomo.pdf): visione e demo simulata, nessun impianto vero
+
+Le presentazioni descrivono la versione scritta nel documento; le novità sono nel [registro delle versioni](https://gestionale.maspo.it/changelog).
+
+## Licenza
+Manuale, guide e presentazioni: © MASPO SRL. Si possono leggere, scaricare e condividere senza modifiche.
+I prompt e il codice del repository hanno la [licenza MIT](../LICENSE).
+
+Domande: info@maspo.it

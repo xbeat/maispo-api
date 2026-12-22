@@ -3,6 +3,7 @@
 Connect Claude, ChatGPT, Muse, an open model or your own program to [MAISPO](https://maispo.eu), the Italian management
 software by MASPO SRL. [In italiano](LEGGIMI.md).
 
+- [`materiali/`](materiali/README.md): user manual, starter guides, ready prompts and presentations, in Italian.
 - [`openapi.yaml`](openapi.yaml): the calls.
 - [`bridge/maispo_mcp.py`](bridge/maispo_mcp.py): an MCP server for the clients that run on your computer. One Python file, no package to install.
 - [`examples/open_model_agent.py`](examples/open_model_agent.py): an agent on any model behind an OpenAI-compatible API.
@@ -100,4 +101,4 @@ opening an issue, without tokens or company data.
 python3 -m unittest
 ```
 
-MIT licence for this repository. MAISPO itself is commercial software.
+MIT licence for this repository, except the PDF documents in `materiali/` (© MASPO SRL, free to read and share unchanged). MAISPO itself is commercial software.

@@ -13,3 +13,5 @@ MASPO SRL. I comandi completi sono nel [README](README.md), in inglese; qui c'è
 4. **Quando decide una persona.** Alcuni strumenti aspettano una persona dell'azienda, nella pagina Agenti del gestionale.
 5. **I dati.** Quello che l'agente legge arriva al fornitore del modello che hai scelto, con il tuo contratto. Con un modello
    sul tuo server resta lì.
+
+Manuale, guide di avvio, prompt pronti e presentazioni: [materiali](materiali/README.md).
