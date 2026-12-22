@@ -1,0 +1,103 @@
+openapi: 3.1.0
+info:
+  title: MAISPO agents API
+  version: "1"
+  description: >
+    The API that AI agents and your own programs use on MAISPO. Every function of the software is a tool with a name and
+    fixed fields. A token belongs to one agent and works only on the companies it was given.
+servers:
+  - url: https://gestionale.maspo.it/api/agenti/v1
+    description: MAISPO cloud
+  - url: https://{host}/api/agenti/v1
+    description: MAISPO on your own server
+    variables: {host: {default: gestionale.example.com}}
+security:
+  - token: []
+paths:
+  /strumenti:
+    get:
+      operationId: listTools
+      summary: The tools this token may use, with their fields
+      parameters: [{$ref: "#/components/parameters/Company"}]
+      responses:
+        "200":
+          description: The tools
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  ok: {type: boolean}
+                  versione: {type: string, description: version of the software}
+                  azienda: {type: string}
+                  strumenti: {type: array, items: {$ref: "#/components/schemas/Tool"}}
+        "401": {$ref: "#/components/responses/Refused"}
+        "403": {$ref: "#/components/responses/Refused"}
+  /strumenti/{nome}:
+    post:
+      operationId: useTool
+      summary: Use a tool
+      parameters:
+        - $ref: "#/components/parameters/Company"
+        - {name: nome, in: path, required: true, schema: {type: string}, example: fatture_da_incassare}
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [arguments]
+              properties:
+                arguments: {type: object, description: the fields of the tool's inputSchema}
+      responses:
+        "200":
+          description: The answer of the tool. A request that must wait for a person says so and carries its number.
+          content: {application/json: {schema: {type: object}}}
+        "400": {$ref: "#/components/responses/Refused"}
+        "401": {$ref: "#/components/responses/Refused"}
+        "403": {$ref: "#/components/responses/Refused"}
+  /richieste/{id}:
+    get:
+      operationId: getRequest
+      summary: What a person decided on a waiting request
+      parameters:
+        - $ref: "#/components/parameters/Company"
+        - {name: id, in: path, required: true, schema: {type: integer}}
+      responses:
+        "200":
+          description: The request
+          content: {application/json: {schema: {type: object}}}
+        "404": {$ref: "#/components/responses/Refused"}
+components:
+  securitySchemes:
+    token: {type: http, scheme: bearer}
+  parameters:
+    Company:
+      name: X-Azienda
+      in: header
+      required: true
+      description: the code of the company
+      schema: {type: string}
+      example: az_12
+  responses:
+    Refused:
+      description: Refused, with the reason
+      content:
+        application/json:
+          schema:
+            type: object
+            properties:
+              ok: {type: boolean, const: false}
+              error: {type: string}
+  schemas:
+    Tool:
+      type: object
+      properties:
+        name: {type: string}
+        description: {type: string, description: in Italian}
+        annotations:
+          type: object
+          properties:
+            readOnlyHint: {type: boolean, description: true when the tool only reads}
+            requiresPerson: {type: boolean, description: true when a person of the company decides before it runs}
+        inputSchema: {type: object, description: JSON Schema of the fields}
