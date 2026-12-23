@@ -1,6 +1,6 @@
 # Materiali su MAISPO
 
-In italiano. Tutti i dati negli esempi e nelle schermate sono inventati.
+In italiano, i pitch nuovi in cinque lingue. Tutti i dati negli esempi e nelle schermate sono inventati.
 
 ## Manuale
 - [Manuale del gestionale](manuale/Manuale-del-gestionale-MAISPO.pdf): come si usa, passo per passo
@@ -20,7 +20,7 @@ Un'azienda inventata, le cose da fare e che cosa si deve vedere. Per avere la de
 - [Imprese](pitch/MAISPO-Imprese.pdf)
 - [Studi professionali](pitch/MAISPO-Studi.pdf)
 - [Studi di fiscalità internazionale](pitch/MAISPO-Studi-fiscalita-internazionale.pdf)
-- [Albergo e ristorante](pitch/MAISPO-Albergo-e-ristorante.pdf)
+- Alberghi e ristorazione, con una pagina per ogni modulo: [italiano](pitch/alberghi-ristorazione/MAISPO-alberghi-ristorazione-it.pdf), [English](pitch/alberghi-ristorazione/MAISPO-hotels-restaurants-en.pdf), [français](pitch/alberghi-ristorazione/MAISPO-hotels-restaurants-fr.pdf), [Deutsch](pitch/alberghi-ristorazione/MAISPO-hotels-restaurants-de.pdf), [español](pitch/alberghi-ristorazione/MAISPO-hotels-restaurants-es.pdf); la [pagina sul sito](https://maispo.eu/it/gestionale/alberghi-ristorazione/)
 - [Azienda agricola](pitch/MAISPO-Agricola.pdf)
 - [Energia: venditore e rete di agenzie](pitch/MAISPO-Energia-rete-agenzie.pdf)
 - [Il sistema produttivo autonomo](pitch/Il-sistema-produttivo-autonomo.pdf): visione e demo simulata, nessun impianto vero
