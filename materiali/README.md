@@ -10,6 +10,12 @@ In italiano. Tutti i dati negli esempi e nelle schermate sono inventati.
 - [Kit di avvio del distributore di carburanti](onboarding/Kit-di-avvio-distributore.pdf), con i [file di esempio](onboarding/esempi)
 - [Prompt pronti per Muse, Claude, ChatGPT e modelli aperti](prompt/README.md)
 
+## Prove guidate
+Un'azienda inventata, le cose da fare e che cosa si deve vedere. Per avere la demo: info@maspo.it.
+- [Studio professionale](onboarding/Prova-guidata-studio-professionale.pdf): 12 prove con due clienti dello studio, poi cinque richieste a un agente
+- [PEC: multe e atti](onboarding/Prova-guidata-PEC-multe-e-atti.pdf): atti simulati, termini e pratica pronta
+- [Albergo](onboarding/Prova-guidata-albergo.pdf): 12 prove sulla cassa accanto al gestionale prenotazioni
+
 ## Presentazioni
 - [Imprese](pitch/MAISPO-Imprese.pdf)
 - [Studi professionali](pitch/MAISPO-Studi.pdf)
